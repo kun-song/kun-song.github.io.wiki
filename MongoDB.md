@@ -44,5 +44,5 @@ db.stats()
 查看某 document 的大小：
 
 ```
-Object.bsonsize(db.collection.findOne(...))
+Object.bsonsize(db.document.findOne(...))
 ```
