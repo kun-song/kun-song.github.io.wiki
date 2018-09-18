@@ -41,4 +41,8 @@ db.stats()
 
 其中 `avgObjSize` = `dataSize` / `objects`，容量单位为 B。
 
+查看某 document 的大小：
 
+```
+Object.bsonsize(db.collection.findOne(...))
+```
