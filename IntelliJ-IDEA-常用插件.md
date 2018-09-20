@@ -8,3 +8,5 @@
 * JProfile
 * JRebel
 * JVisualVM
+* ANTLR
+* Cursive
