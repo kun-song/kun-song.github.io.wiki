@@ -6,6 +6,8 @@
 (scroll-bar-mode -1)
 (global-company-mode t)
 
+(setq cursor-type 'bar)
+
 (defun open-init-file()
   (interactive)
   (find-file "~/.emacs.d/init.el"))
