@@ -1,5 +1,8 @@
 教程 `C-h t`
+
 退出 `C-x C-c`
+
+开启行号 `M-x linum-mode`
 
 
 ## emacs 基本用法
