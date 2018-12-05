@@ -1,8 +1,28 @@
+```
+(linum-mode t)
+(tool-bar-mode -1)
+(scroll-bar-mode -1)
+
+(defun open-init-file()
+  (interactive)
+  (find-file "~/.emacs.d/init.el"))
+
+(global-set-key (kbd "<f1>") 'open-init-file)
+```
+
 教程 `C-h t`
 
 退出 `C-x C-c`
 
 开启行号 `M-x linum-mode`
+
+关闭工具栏 `M-x tool-bar-mode`，或者在 .emacs.d/init.el 文件中添加：
+
+```
+(tool-bar-mode -1)
+```
+
+添加完后立即生效。
 
 
 ## emacs 基本用法
