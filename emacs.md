@@ -1,7 +1,10 @@
 ```
-(linum-mode t)
+(package-initialize)
+
+(global-linum-mode t)
 (tool-bar-mode -1)
 (scroll-bar-mode -1)
+(global-company-mode t)
 
 (defun open-init-file()
   (interactive)
